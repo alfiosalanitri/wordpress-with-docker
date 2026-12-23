@@ -2,6 +2,10 @@
 
 A Docker Compose stack for WordPress — Nginx + PHP-FPM + MariaDB — built for local development and ready to run in production as a self-hosted deployment (Cloudflare Tunnel, hardened config, automated backups).
 
+> 🎬 Video walkthrough: [WordPress with Docker: Nginx, PHP-FPM and MariaDB, from local dev to Cloudflare Tunnel](https://www.youtube.com/watch?v=fwC4gSA021E)
+
+> 📖 Full write-up (how it works, design choices, limitations): [alfiosalanitri.it/projects/wordpress-with-docker](https://www.alfiosalanitri.it/projects/wordpress-with-docker)
+
 ---
 
 ## Going to production — pick ONE path
